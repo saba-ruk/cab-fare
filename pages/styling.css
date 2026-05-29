@@ -1,0 +1,166 @@
+/* Sidebar container */
+section[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #ff9800, #ffb347);
+  padding-top: 20px;
+}
+
+/* Sidebar header */
+section[data-testid="stSidebar"] h2 {
+  text-align: center;
+  color: #f5f5f5;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+header,
+footer,
+.css-18e3th9 {
+  visibility: hidden;
+  height: 0;
+  padding: 0;
+  margin: 0;
+}
+.st-emotion-cache-zy6yx3 {
+  width: 100%;
+  padding: 3rem 5rem 5rem;
+  max-width: initial;
+  min-width: auto;
+}
+
+.stApp {
+  background-color: #ffa500;
+  color: #fff;
+  min-height: 100vh;
+  padding-top: 0;
+}
+
+/* Remove top padding */
+.main .block-container {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+    font-family: "southern beach";
+  padding: 0%;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: 64px;
+  color: #ffffff;
+  font-weight: 400;
+  font-family: "southern beach";
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero,
+.observations-text p {
+  font-size: 20px;
+  color: #fff3b0;
+  font-weight: 500;
+}
+
+/* Dataframe styling */
+[data-testid="stDataFrame"] {
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Charts background */
+canvas {
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+.select-year-text,
+.fuel-trend-text,
+.inflation-trend-text,
+.summary-text,
+.observations-text {
+  font-size: 30px;
+  padding: 15px;
+    font-family: 'inter', sans-serif; 
+  font-weight: 600;
+  color: #ffffff;
+}
+/* Remove empty Streamlit widget labels */
+label[data-testid="stWidgetLabel"] {
+  display: none !important;
+}
+
+.fuel-trend-text,
+.inflation-trend-text,
+.summary-text {
+  margin-bottom: 10px;
+}
+.button-container {
+  text-align: center;
+  margin-top: 0; /* Changed from 30px */
+  width: 100%;
+  display: block;
+}
+
+/* Blue button styling */
+.stButton > button {
+  background: linear-gradient(135deg, #1e90ff 0%, #4169e1 100%);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 18px 45px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  min-width: 280px;
+  letter-spacing: 0.5px;
+  font-family: "Arial", sans-serif;
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+  margin: 0px auto; /* Center horizontally, 20px vertical margin */
+  display: block; /* Ensures it can be centered with margin: auto */
+}
+
+.stButton > button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #4169e1 0%, #6495ed 100%);
+}
+
+.stButton > button:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+/* Make all metric values white */
+[data-testid="stMetricValue"] {
+  color: white !important;
+}
+
+/* Make all metric labels white */
+[data-testid="stMetricLabel"] {
+  color: white !important;
+}
+
+.sub {
+    color: #FFF3B0;
+        font-family: 'inter', sans-serif; 
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Plotly card styling */
+div[data-testid="stPlotlyChart"] {
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    background: white;
+    padding: 10px;
+    margin-bottom: 20px;
+
+    /* IMPORTANT */
+    overflow: hidden;
+}
